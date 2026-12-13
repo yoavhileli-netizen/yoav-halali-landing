@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>הדף לא נמצא | יואב הללי אינסטלציה ושיפוצים</title>
+<meta name="robots" content="noindex">
+<!-- כל הנתיבים בעמוד הזה מוחלטים, כי הוא מוגש מכל כתובת שגויה באתר -->
+<link rel="icon" href="/assets/favicon.png" sizes="96x96" type="image/png">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<style>
+/* גופנים מאוחסנים עם הדף: Heebo ו-Frank Ruhl Libre, רישיון SIL OFL 1.1, עברית ולטינית בלבד */
+@font-face{font-family:'Frank Ruhl Libre';font-style:normal;font-weight:700 900;font-display:swap;src:url(/assets/fonts/frank-ruhl-libre-hebrew.woff2) format('woff2');unicode-range:U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F}
+@font-face{font-family:'Frank Ruhl Libre';font-style:normal;font-weight:700 900;font-display:swap;src:url(/assets/fonts/frank-ruhl-libre-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:400 900;font-display:swap;src:url(/assets/fonts/heebo-hebrew.woff2) format('woff2');unicode-range:U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:400 900;font-display:swap;src:url(/assets/fonts/heebo-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* ===== טוקנים. בלוק ה-:root מועתק מילה במילה מ-index.html. החלפת פלטה שם מחייבת העתקה מחדש לכאן ===== */
+:root{
+  --ink:#0A0A19; --ink-2:#101028; --ink-3:#191937; --ink-4:#202047;
+  --gold:#47B8EB; --gold-2:#97D9F7; --gold-deep:#086691; --gold-ink:#061318;
+  --ivory:#EFF3F5; --ivory-2:#FAFCFC; --paper:#DEE6EA;
+  --text-d:#EAEEF0; --muted-d:#B1B1C3; --soft-d:#868697;
+  --text-l:#1B1B32; --muted-l:#5E5E74;
+  --ok:#2F9C6C; --bad:#C6494B; --wa:#25D366;
+  --fill-d:#9292A5; --fill-l:#63637A;
+  --ink-rgb:10,10,25; --gold-rgb:71,184,235; --gold-deep-rgb:8,102,145; --ivory-rgb:239,243,245; --text-l-rgb:27,27,50;
+  --bad-d:#E36B6D; --ok-rgb:47,156,108; --bad-rgb:198,73,75;
+  --hc:#FFD400; --inv-bg:#F3F3FF; --gray-bg:#0B0B0B;
+  --serif:'Frank Ruhl Libre',Georgia,'Times New Roman',serif;
+  --sans:'Heebo',-apple-system,'Segoe UI',Arial,sans-serif;
+  --r:16px; --r-s:12px; --ease:cubic-bezier(.16,1,.3,1);
+  --w:760px; --w-card:640px;
+  --dock:calc(56px + env(safe-area-inset-bottom));
+}
+@media (min-width:880px){:root{--dock:0px}}
+
+/* ===== בסיס ===== */
+*{margin:0;padding:0;box-sizing:border-box}
+html{overflow-x:hidden;-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+body{font-family:var(--sans);background:var(--ink);color:var(--text-d);min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2rem 1.35rem calc(2rem + var(--dock));line-height:1.7;-webkit-font-smoothing:antialiased}
+/* padding לאזור לחיצה של 44 פיקסלים לפחות, ומרווח שלילי שמשאיר את הפריסה כמו שהייתה */
+.brand{font-weight:900;font-size:1rem;color:#fff;text-decoration:none;padding:9px 4px;margin:-9px 0 calc(2rem - 9px)}
+main{display:flex;flex-direction:column;align-items:center}
+main:focus{outline:none}
+h1{font-family:var(--serif);font-size:clamp(1.35rem,4.5vw,1.9rem);font-weight:700;line-height:1.38;margin:.7rem 0 .6rem;text-wrap:balance}
+p{color:var(--muted-d);max-width:440px;margin-bottom:2rem;text-wrap:pretty}
+.code{font-family:var(--serif);font-size:clamp(3.4rem,14vw,5.5rem);font-weight:900;color:var(--gold-2);line-height:1;margin-bottom:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:16px 40px;border-radius:12px;background:linear-gradient(135deg,var(--gold) 0%,var(--gold-2) 45%,var(--gold) 100%);color:var(--gold-ink);font-weight:900;font-size:1.05rem;line-height:1.35;text-decoration:none}
+.links{margin-top:2.6rem;margin-bottom:0;font-size:max(14px,.9rem);color:var(--soft-d)}
+.links a{color:var(--gold-2);text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:11px 3px;margin:0 6px}
+a:focus-visible{outline:3px solid #fff;outline-offset:3px;border-radius:4px}
+/* ===== גוון בהיר, כמו הגרסה הקצרה ===== */
+body{background:#E6F5FD;color:var(--text-l)}
+.brand{color:var(--text-l)}
+p{color:var(--muted-l)}
+.code{color:var(--gold-deep)}
+.links{color:var(--muted-l)}
+.links a{color:var(--gold-deep)}
+a:focus-visible{outline-color:var(--gold-deep)}
+
+/* ===== נגישות. הרכיב מועתק מ-index.html, עם אותו מפתח אחסון, כדי שההגדרות יעברו בין העמודים ===== */
+.skip{position:fixed;top:-200px;left:16px;z-index:100;background:#fff;color:var(--text-l);padding:12px 18px;border-radius:12px;font-weight:800;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.skip:focus{top:16px;outline:3px solid var(--gold)}
+.a11y-btn{
+  position:fixed;left:0;bottom:0;z-index:60;width:44px;
+  height:calc(44px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);
+  border:2px solid var(--gold);border-left:0;border-radius:0 14px 0 0;background:var(--text-l);color:#fff;cursor:pointer;
+  display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+@media (min-width:880px){
+  .a11y-btn{top:50%;bottom:auto;transform:translateY(-50%);width:50px;height:54px;padding-bottom:0;border-radius:0 16px 16px 0}
+}
+.a11y-btn svg{width:30px;height:30px;fill:none;stroke:currentColor}
+@media (hover:hover) and (pointer:fine){.a11y-btn:hover{background:var(--ink-4)}}
+.a11y-btn:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.a11y-panel{
+  position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:61;width:min(340px,94vw);max-height:92vh;overflow:auto;
+  background:#fff;color:var(--text-l);border-radius:0 16px 16px 0;padding:16px 16px 18px;box-shadow:0 24px 60px rgba(0,0,0,.45);
+  text-align:right;font-size:1rem;line-height:1.5;
+}
+.a11y-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.a11y-head b{font-size:1.15rem;font-weight:900}
+.a11y-close{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(var(--text-l-rgb),.25);background:#fff;color:var(--text-l);cursor:pointer;display:grid;place-items:center}
+.a11y-close svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.a11y-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.a11y-grid button,.a11y-reset{
+  min-height:48px;padding:8px 10px;border-radius:12px;border:1.5px solid rgba(var(--text-l-rgb),.25);background:var(--ivory);color:var(--text-l);
+  font-family:inherit;font-size:.95rem;font-weight:700;cursor:pointer;line-height:1.3;text-align:center;
+}
+.a11y-grid button[aria-pressed="true"]{background:var(--text-l);color:#fff;border-color:var(--text-l)}
+.a11y-grid button:focus-visible,.a11y-reset:focus-visible,.a11y-close:focus-visible,.a11y-foot a:focus-visible{outline:3px solid var(--gold-deep);outline-offset:2px}
+.a11y-reset{width:100%;margin-top:10px;background:#fff}
+.a11y-foot{margin-top:12px;font-size:.92rem;text-align:center;max-width:none;color:var(--text-l)}
+.a11y-foot a{color:var(--text-l);text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:11px 4px}
+.a11y-foot{margin-bottom:0}
+@media (max-width:720px){
+  .a11y-panel{top:auto;bottom:0;transform:none;width:100vw;border-radius:16px 16px 0 0;max-height:80vh;padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+}
+html.a11y-font-1{font-size:112%}
+html.a11y-font-2{font-size:125%}
+html.a11y-font-3{font-size:140%}
+html.a11y-contrast{--ink:#000;--ink-2:#000;--ink-3:#111;--ink-4:#111;--ivory:#fff;--ivory-2:#fff;--paper:#fff;--text-d:#fff;--muted-d:#fff;--soft-d:#fff;--text-l:#000;--muted-l:#000;--gold:#ffd400;--gold-2:#ffe14d;--gold-deep:#4a3a00;--fill-d:#fff;--fill-l:#000;--ink-rgb:0,0,0;--gold-rgb:255,212,0;--gold-deep-rgb:74,58,0;--ivory-rgb:255,255,255;--text-l-rgb:0,0,0;--inv-bg:#fff;--gray-bg:#000}
+html.a11y-contrast .btn{background:var(--gold);color:#000}
+html.a11y-gray .brand,html.a11y-gray main,html.a11y-gray .a11y-btn{filter:grayscale(1)}
+html.a11y-invert .brand,html.a11y-invert main,html.a11y-invert .a11y-btn{filter:invert(1) hue-rotate(180deg)}
+html.a11y-invert body{background:var(--inv-bg)}
+html.a11y-gray body{background:var(--gray-bg)}
+html.a11y-links a{text-decoration:underline!important;text-underline-offset:3px;font-weight:800!important}
+html.a11y-links .btn{outline:3px solid #fff;outline-offset:2px}
+html.a11y-readable body,html.a11y-readable h1,html.a11y-readable .code{font-family:Arial,Helvetica,sans-serif!important}
+html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+html.a11y-cursor,html.a11y-cursor *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 9.5-6.5 1.2 4 7.6-2.8 1.5-4-7.6L5 18.5z' fill='%23000' stroke='%23fff' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E") 7 4,auto!important}
+html.a11y-lines p:not(.code){line-height:2.2!important}
+html.a11y-lines h1{line-height:1.8!important}
+html.a11y-heads h1{outline:3px solid var(--hc);outline-offset:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דלג לתוכן הראשי</a>
+<a class="brand" href="/">יואב הללי אינסטלציה ושיפוצים</a>
+<main id="main" tabindex="-1">
+  <p class="code">404</p>
+  <h1>הדף שחיפשת לא נמצא</h1>
+  <p>יכול להיות שהקישור השתנה, או שנפלה טעות בכתובת. בוא נחזיר אותך למקום הנכון.</p>
+  <a class="btn" href="/">חזרה לעמוד הראשי</a>
+  <!-- המייל נלקח מהאתר הקודם וממתין לאישור של יואב לפרסום. -->
+  <p class="links"><a href="/legal.html#terms">תקנון</a><a href="/legal.html#refunds">ביטולים</a><a href="/legal.html#privacy">פרטיות</a><a href="/legal.html#accessibility">נגישות</a><a href="mailto:yoavhileli@gmail.com">יצירת קשר</a></p>
+</main>
+
+<button type="button" class="a11y-btn" id="a11yBtn" aria-label="פתיחת תפריט נגישות" aria-expanded="false" aria-controls="a11yPanel">
+  <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"/><path d="M10 16.5l2 -3l2 3m-2 -3v-2l3 -1m-6 0l3 1"/><path d="M11.5 7.5a.5 .5 0 1 0 1 0a.5 .5 0 1 0 -1 0" fill="currentColor"/></svg>
+</button>
+<div class="a11y-panel" id="a11yPanel" role="dialog" aria-modal="false" aria-label="תפריט נגישות" hidden>
+  <div class="a11y-head"><b>תפריט נגישות</b><button type="button" class="a11y-close" id="a11yClose" aria-label="סגירת תפריט הנגישות"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6l-12 12"/><path d="M6 6l12 12"/></svg></button></div>
+  <div class="a11y-grid">
+    <button type="button" data-a11y="font+">הגדלת טקסט</button>
+    <button type="button" data-a11y="font-">הקטנת טקסט</button>
+    <button type="button" data-a11y="contrast" aria-pressed="false">ניגודיות גבוהה</button>
+    <button type="button" data-a11y="gray" aria-pressed="false">שחור לבן</button>
+    <button type="button" data-a11y="invert" aria-pressed="false">היפוך צבעים</button>
+    <button type="button" data-a11y="links" aria-pressed="false">הדגשת קישורים</button>
+    <button type="button" data-a11y="readable" aria-pressed="false">גופן קריא</button>
+    <button type="button" data-a11y="motion" aria-pressed="false">עצירת אנימציות</button>
+    <button type="button" data-a11y="cursor" aria-pressed="false">סמן גדול</button>
+    <button type="button" data-a11y="lines" aria-pressed="false">ריווח שורות</button>
+    <button type="button" data-a11y="heads" aria-pressed="false">הדגשת כותרות</button>
+  </div>
+  <button type="button" class="a11y-reset" data-a11y="reset">איפוס כל ההגדרות</button>
+  <p class="a11y-foot"><a href="/legal.html#accessibility">להצהרת הנגישות המלאה</a></p>
+</div>
+
+<script>
+/* תפריט הנגישות: 11 מצבים, כל אחד מחלקה על html, נשמר ב-localStorage */
+(function(){
+  var root = document.documentElement, btn = document.getElementById('a11yBtn'), panel = document.getElementById('a11yPanel');
+  if (!btn || !panel) return;
+  var toggles = ['contrast','gray','invert','links','readable','motion','cursor','lines','heads'];
+  var state = {font:0};
+  try { state = Object.assign(state, JSON.parse(localStorage.getItem('lp_a11y') || '{}')); } catch(err){}
+  function apply(){
+    root.classList.remove('a11y-font-1','a11y-font-2','a11y-font-3');
+    if (state.font > 0) root.classList.add('a11y-font-' + state.font);
+    toggles.forEach(function(k){
+      root.classList.toggle('a11y-' + k, !!state[k]);
+      var b = panel.querySelector('[data-a11y="' + k + '"]'); if (b) b.setAttribute('aria-pressed', state[k] ? 'true' : 'false');
+    });
+    try { localStorage.setItem('lp_a11y', JSON.stringify(state)); } catch(err){}
+  }
+  function open(){ panel.hidden = false; btn.setAttribute('aria-expanded','true'); var f = panel.querySelector('button'); if (f) f.focus(); }
+  function close(){ panel.hidden = true; btn.setAttribute('aria-expanded','false'); btn.focus(); }
+  btn.addEventListener('click', function(){ panel.hidden ? open() : close(); });
+  document.getElementById('a11yClose').addEventListener('click', close);
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !panel.hidden) close(); });
+  document.addEventListener('click', function(e){ if (!panel.hidden && !panel.contains(e.target) && e.target !== btn && !btn.contains(e.target)) close(); });
+  panel.addEventListener('click', function(e){
+    var b = e.target.closest('[data-a11y]'); if (!b) return;
+    var k = b.getAttribute('data-a11y');
+    if (k === 'font+') state.font = Math.min(3, (state.font||0) + 1);
+    else if (k === 'font-') state.font = Math.max(0, (state.font||0) - 1);
+    else if (k === 'reset') state = {font:0};
+    else state[k] = !state[k];
+    apply();
+  });
+  apply();
+})();
+</script>
+</body>
+</html>

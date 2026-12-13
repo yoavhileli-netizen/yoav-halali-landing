@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>מידע משפטי | יואב הללי אינסטלציה ושיפוצים</title>
+<meta name="description" content="תקנון ותנאי שימוש, מדיניות ביטולים והחזרים, מדיניות פרטיות והצהרת נגישות של יואב הללי אינסטלציה ושיפוצים.">
+<link rel="icon" href="assets/favicon.png" sizes="96x96" type="image/png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+/* גופנים מאוחסנים עם הדף: Heebo ו-Frank Ruhl Libre, רישיון SIL OFL 1.1, עברית ולטינית בלבד */
+@font-face{font-family:'Frank Ruhl Libre';font-style:normal;font-weight:700 900;font-display:swap;src:url(assets/fonts/frank-ruhl-libre-hebrew.woff2) format('woff2');unicode-range:U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F}
+@font-face{font-family:'Frank Ruhl Libre';font-style:normal;font-weight:700 900;font-display:swap;src:url(assets/fonts/frank-ruhl-libre-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:400 900;font-display:swap;src:url(assets/fonts/heebo-hebrew.woff2) format('woff2');unicode-range:U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F}
+@font-face{font-family:'Heebo';font-style:normal;font-weight:400 900;font-display:swap;src:url(assets/fonts/heebo-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* ===== טוקנים. בלוק ה-:root מועתק מילה במילה מ-index.html. החלפת פלטה שם מחייבת העתקה מחדש לכאן ===== */
+:root{
+  --ink:#0A0A19; --ink-2:#101028; --ink-3:#191937; --ink-4:#202047;
+  --gold:#47B8EB; --gold-2:#97D9F7; --gold-deep:#086691; --gold-ink:#061318;
+  --ivory:#EFF3F5; --ivory-2:#FAFCFC; --paper:#DEE6EA;
+  --text-d:#EAEEF0; --muted-d:#B1B1C3; --soft-d:#868697;
+  --text-l:#1B1B32; --muted-l:#5E5E74;
+  --ok:#2F9C6C; --bad:#C6494B; --wa:#25D366;
+  --fill-d:#9292A5; --fill-l:#63637A;
+  --ink-rgb:10,10,25; --gold-rgb:71,184,235; --gold-deep-rgb:8,102,145; --ivory-rgb:239,243,245; --text-l-rgb:27,27,50;
+  --bad-d:#E36B6D; --ok-rgb:47,156,108; --bad-rgb:198,73,75;
+  --hc:#FFD400; --inv-bg:#F3F3FF; --gray-bg:#0B0B0B;
+  --serif:'Frank Ruhl Libre',Georgia,'Times New Roman',serif;
+  --sans:'Heebo',-apple-system,'Segoe UI',Arial,sans-serif;
+  --r:16px; --r-s:12px; --ease:cubic-bezier(.16,1,.3,1);
+  --w:760px; --w-card:640px;
+  --dock:calc(56px + env(safe-area-inset-bottom));
+}
+@media (min-width:880px){:root{--dock:0px}}
+
+/* ===== בסיס ===== */
+*{margin:0;padding:0;box-sizing:border-box}
+html{overflow-x:hidden;-webkit-text-size-adjust:100%}
+[hidden]{display:none!important}
+body{font-family:var(--sans);background:var(--ink);color:var(--text-l);font-size:1.05rem;line-height:1.85;-webkit-font-smoothing:antialiased}
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}
+strong{color:var(--text-l);font-weight:800}
+a{color:var(--gold-deep);text-decoration:underline;text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--gold-deep);outline-offset:3px;border-radius:4px}
+@media (hover:hover) and (pointer:fine){main a:hover{color:var(--ink-2)}}
+
+/* ===== פס עליון ===== */
+.topbar{background:var(--ink);padding:1.1rem 1.25rem;text-align:center}
+.brand{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:1rem;color:var(--soft-d);text-decoration:none}
+.brand b{font-weight:900;color:#fff}
+/* אזור לחיצה של 44 פיקסלים לפחות לקישור המותג, בלי לשנות את גובה הפס */
+.topbar .brand{padding:8px 4px;margin:-8px 0}
+
+/* ===== גוף העמוד. main ברוחב מלא עם רקע משלו, והטקסט בעמודה של 780 פיקסלים ===== */
+main{background:var(--ivory)}
+main:focus{outline:none}
+.wrap{padding:2.6rem max(1.35rem,calc((100% - 780px)/2 + 1.35rem)) 3.5rem}
+h1{font-family:var(--serif);font-size:clamp(1.7rem,5vw,2.4rem);font-weight:900;line-height:1.25;margin-bottom:.5rem}
+.updated{color:var(--muted-l);font-size:.95rem;margin-bottom:2.2rem}
+h2{font-family:var(--serif);font-size:clamp(1.25rem,3.4vw,1.6rem);font-weight:700;line-height:1.38;color:var(--ink-2);margin:2.6rem 0 .8rem;scroll-margin-top:1.5rem}
+h3{font-size:1.08rem;font-weight:800;line-height:1.5;margin:1.4rem 0 .35rem}
+p{margin-bottom:.85rem;color:var(--muted-l)}
+ul{margin:0 1.3rem .95rem 0;color:var(--muted-l)}
+li{margin-bottom:.4rem}
+.toc{background:#fff;border:1px solid rgba(var(--text-l-rgb),.12);border-radius:var(--r);padding:1.2rem 1.4rem;margin-bottom:2rem}
+.toc p{font-weight:800;color:var(--text-l);margin-bottom:.3rem}
+.toc ul{margin:0;list-style:none}
+.toc li{margin-bottom:0}
+.toc a,.back{display:inline-block;padding:7px 0}
+.note{background:#fff;border-inline-start:4px solid var(--gold);border-radius:0 12px 12px 0;padding:1rem 1.2rem;margin:1.2rem 0}
+.note p{margin-bottom:0}
+.back{margin-top:2.6rem;font-weight:800}
+.fill{display:inline;border:1px dashed currentColor;border-radius:6px;padding:1px 6px;opacity:1;color:var(--fill-l);font-size:max(14px,.9rem);font-weight:600}
+
+/* ===== פוטר: אותו פוטר של הדף הראשי, בלי הודעת ההסכמה ===== */
+footer{background:var(--ink);color:var(--muted-d);padding:2.4rem 20px 2.2rem;font-size:.92rem;line-height:1.7;text-align:center}
+footer{padding-bottom:calc(2.2rem + var(--dock))}
+footer .brand{display:block;color:var(--gold-2);font-size:1.05rem;line-height:1.5;margin-bottom:12px}
+footer p{color:var(--muted-d);margin:0 auto 6px;max-width:var(--w-card)}
+footer a{color:var(--muted-d);text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:11px 3px;margin:-9px 0}
+footer a:focus-visible,.topbar a:focus-visible{outline:3px solid currentColor;outline-offset:2px;border-radius:4px}
+footer nav{margin-top:6px}
+footer .nw{white-space:nowrap}
+footer .fill{color:var(--fill-d)}
+
+/* ===== נגישות. הרכיב מועתק מ-index.html, עם אותו מפתח אחסון, כדי שההגדרות יעברו בין העמודים ===== */
+.skip{position:fixed;top:-200px;left:16px;z-index:100;background:#fff;color:var(--text-l);padding:12px 18px;border-radius:12px;font-weight:800;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.skip:focus{top:16px;outline:3px solid var(--gold)}
+.a11y-btn{
+  position:fixed;left:0;bottom:0;z-index:60;width:44px;
+  height:calc(44px + env(safe-area-inset-bottom));padding-bottom:env(safe-area-inset-bottom);
+  border:2px solid var(--gold);border-left:0;border-radius:0 14px 0 0;background:var(--text-l);color:#fff;cursor:pointer;
+  display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+@media (min-width:880px){
+  .a11y-btn{top:50%;bottom:auto;transform:translateY(-50%);width:50px;height:54px;padding-bottom:0;border-radius:0 16px 16px 0}
+}
+.a11y-btn svg{width:30px;height:30px;fill:none;stroke:currentColor}
+@media (hover:hover) and (pointer:fine){.a11y-btn:hover{background:var(--ink-4)}}
+/* הכפתור צף מעל רקע בהיר ומעל רקע כהה, ולכן סימון הפוקוס דו גוני: טבעת לבנה בין שתי טבעות כהות. טבעת לבנה לבד נעלמת מעל הרקע הבהיר */
+.a11y-btn:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 8px var(--text-l),0 10px 30px rgba(0,0,0,.4)}
+.a11y-panel{
+  position:fixed;left:0;top:50%;transform:translateY(-50%);z-index:61;width:min(340px,94vw);max-height:92vh;overflow:auto;
+  background:#fff;color:var(--text-l);border-radius:0 16px 16px 0;padding:16px 16px 18px;box-shadow:0 24px 60px rgba(0,0,0,.45);
+  text-align:right;font-size:1rem;line-height:1.5;
+}
+.a11y-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.a11y-head b{font-size:1.15rem;font-weight:900}
+.a11y-close{width:44px;height:44px;border-radius:50%;border:1.5px solid rgba(var(--text-l-rgb),.25);background:#fff;color:var(--text-l);cursor:pointer;display:grid;place-items:center}
+.a11y-close svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+.a11y-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.a11y-grid button,.a11y-reset{
+  min-height:48px;padding:8px 10px;border-radius:12px;border:1.5px solid rgba(var(--text-l-rgb),.25);background:var(--ivory);color:var(--text-l);
+  font-family:inherit;font-size:.95rem;font-weight:700;cursor:pointer;line-height:1.3;text-align:center;
+}
+.a11y-grid button[aria-pressed="true"]{background:var(--text-l);color:#fff;border-color:var(--text-l)}
+.a11y-grid button:focus-visible,.a11y-reset:focus-visible,.a11y-close:focus-visible,.a11y-foot a:focus-visible{outline:3px solid var(--gold-deep);outline-offset:2px}
+.a11y-reset{width:100%;margin-top:10px;background:#fff}
+.a11y-foot{margin-top:12px;font-size:.92rem;text-align:center;max-width:none;color:var(--text-l)}
+.a11y-foot a{color:var(--text-l);text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:11px 4px}
+.a11y-foot{margin-bottom:0}
+@media (max-width:720px){
+  .a11y-panel{top:auto;bottom:0;transform:none;width:100vw;border-radius:16px 16px 0 0;max-height:80vh;padding-bottom:calc(18px + env(safe-area-inset-bottom))}
+}
+html.a11y-font-1{font-size:112%}
+html.a11y-font-2{font-size:125%}
+html.a11y-font-3{font-size:140%}
+html.a11y-contrast{--ink:#000;--ink-2:#000;--ink-3:#111;--ink-4:#111;--ivory:#fff;--ivory-2:#fff;--paper:#fff;--text-d:#fff;--muted-d:#fff;--soft-d:#fff;--text-l:#000;--muted-l:#000;--gold:#ffd400;--gold-2:#ffe14d;--gold-deep:#4a3a00;--fill-d:#fff;--fill-l:#000;--ink-rgb:0,0,0;--gold-rgb:255,212,0;--gold-deep-rgb:74,58,0;--ivory-rgb:255,255,255;--text-l-rgb:0,0,0;--inv-bg:#fff;--gray-bg:#000}
+html.a11y-gray .topbar,html.a11y-gray main,html.a11y-gray footer,html.a11y-gray .a11y-btn{filter:grayscale(1)}
+html.a11y-invert .topbar,html.a11y-invert main,html.a11y-invert footer,html.a11y-invert .a11y-btn{filter:invert(1) hue-rotate(180deg)}
+html.a11y-invert body{background:var(--inv-bg)}
+html.a11y-gray body{background:var(--gray-bg)}
+html.a11y-links a{text-decoration:underline!important;text-underline-offset:3px;font-weight:800!important}
+html.a11y-readable body,html.a11y-readable h1,html.a11y-readable h2,html.a11y-readable h3{font-family:Arial,Helvetica,sans-serif!important}
+html.a11y-motion *,html.a11y-motion *::before,html.a11y-motion *::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+html.a11y-cursor,html.a11y-cursor *{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 24 24'%3E%3Cpath d='M4 2l15 9.5-6.5 1.2 4 7.6-2.8 1.5-4-7.6L5 18.5z' fill='%23000' stroke='%23fff' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E") 7 4,auto!important}
+html.a11y-lines p,html.a11y-lines li{line-height:2.2!important}
+html.a11y-lines h1,html.a11y-lines h2,html.a11y-lines h3{line-height:1.8!important}
+html.a11y-heads h1,html.a11y-heads h2,html.a11y-heads h3{outline:3px solid var(--hc);outline-offset:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דלג לתוכן הראשי</a>
+<header class="topbar"><a class="brand" href="./"><b>יואב הללי אינסטלציה ושיפוצים</b></a></header>
+
+<main id="main" class="wrap" tabindex="-1">
+  <h1>מידע משפטי</h1>
+  <p class="updated">יואב הללי, ע.מ. 300588837 · עודכן לאחרונה: 9 בדצמבר 2026</p>
+  <nav class="toc" aria-label="ניווט מהיר">
+    <p>בעמוד הזה:</p>
+    <ul>
+      <li><a href="#terms">תקנון ותנאי שימוש</a></li>
+      <li><a href="#refunds">מדיניות ביטולים והחזרים</a></li>
+      <li><a href="#privacy">מדיניות פרטיות</a></li>
+      <li><a href="#accessibility">הצהרת נגישות</a></li>
+    </ul>
+  </nav>
+
+  <!-- ===== 1. תקנון ותנאי שימוש ===== -->
+  <h2 id="terms">תקנון ותנאי שימוש</h2>
+  <p>הגלישה בדף ופנייה דרכו מהוות הסכמה מלאה לתנאים המפורטים בעמוד זה. התנאים מנוסחים בלשון זכר מטעמי נוחות בלבד ופונים לכל המגדרים.</p>
+
+  <h3>מי אנחנו</h3>
+  <!-- הטלפון והמייל נלקחו מהאתר הקודם וממתינים לאישור של יואב לפרסום. השאלה נמצאת ב-legal-todo.md -->
+  <p>הדף "יואב הללי אינסטלציה ושיפוצים" מופעל על ידי יואב הללי, ע.מ. 300588837, עסק שנותן שירותי אינסטלציה בבית הלקוח. יצירת קשר: טלפון <a href="tel:0526555942" dir="ltr">052-6555942</a>, מייל <a href="mailto:yoavhileli@gmail.com" dir="ltr">yoavhileli@gmail.com</a>.</p>
+
+  <h3>מה מוצע בדף</h3>
+  <p>הדף מציג שירות אינסטלציה בבית הלקוח. בדף אין מחירון, לא מתבצעת בו מכירה ולא נגבה בו תשלום. הפנייה מהדף נעשית בשיחת טלפון או בהודעת ווטסאפ, ומחיר כל עבודה נמסר ללקוח לפני תחילתה, כפי שמתואר בדף.</p>
+
+  <h3>כשרות משפטית וגיל</h3>
+  <p>הפנייה מהדף והזמנת שירות מיועדות לבני 18 ומעלה, או למי שקיבל אישור מאפוטרופוס. פנייה מהדף מהווה הצהרה שאתה כשיר לכך.</p>
+
+  <h3>פנייה מהדף</h3>
+  <p>בדף אין טופס השארת פרטים ואין הרשמה לרשימת תפוצה. הפנייה נעשית ביוזמתך, בשיחת טלפון או בהודעת ווטסאפ למספר שמופיע בדף.</p>
+
+  <h3>קניין רוחני</h3>
+  <p>התכנים בדף, לרבות הטקסטים, העיצוב, התמונות והלוגו, שייכים ליואב הללי או לבעלי הזכויות בהם. אין להעתיק, לשכפל, להפיץ או לפרסם כל חלק מהם ללא אישור מראש ובכתב.</p>
+
+  <h3>חוות דעת, סיפור המקרה והיעדר ייעוץ</h3>
+  <div class="note">
+    <p>התכנים בדף הם מידע כללי על השירות ועל דרך העבודה, ואינם ייעוץ מקצועי או אבחון המותאמים לתקלה מסוימת. חוות הדעת המוצגות בדף הן חוות דעת פומביות שלקוחות פרסמו בעמודי העסק באתר easy.co.il ובאתר המקצוענים, והן מצוטטות מילה במילה, עם ציון המקור לצד כל אחת. חלקן נכתבו על עבודות שאינן אינסטלציה, כפי שמצוין בדף. <strong>חוות הדעת וסיפור המקרה מתארים מקרים מסוימים ואינם מהווים התחייבות לתוצאה, למחיר או לזמן הגעה</strong>, וכל תקלה נבדקת לגופה.</p>
+  </div>
+
+  <h3>שימוש הוגן</h3>
+  <p>אין לעשות בדף או בתכניו שימוש בלתי חוקי, פוגעני, מטעה או מסחרי שלא אושר, ואין לפעול לשיבוש פעילותו. אנו רשאים לחסום גישה למי שהפר את התנאים, בלי שהדבר יגרע מכל סעד אחר.</p>
+
+  <h3>זמינות ותקלות בדף</h3>
+  <p>אנו משתדלים שהדף יהיה זמין ותקין, אך איננו מתחייבים לזמינות רצופה. תקלה בדף, הפסקת שירות של ספק חיצוני או עבודות תחזוקה אינן מהוות הפרה.</p>
+
+  <h3>שינויים בתנאים</h3>
+  <p>אנו רשאים לעדכן את התנאים בכל עת. הנוסח המחייב הוא זה שמופיע בעמוד זה במועד השימוש, ותאריך העדכון האחרון מופיע בראש העמוד.</p>
+
+  <h3>דין וסמכות שיפוט</h3>
+  <p>על תנאים אלה חלים דיני מדינת ישראל, וסמכות השיפוט הבלעדית בכל עניין הנוגע להם נתונה לבתי המשפט המוסמכים בפתח תקווה.</p>
+
+  <!-- ===== 2. מדיניות ביטולים והחזרים. וריאנט ג: אין מכירה בדף. ברגע שנכנס לדף מחיר או הזמנה בתשלום, מחליפים לווריאנט של מכירה ===== -->
+  <h2 id="refunds">מדיניות ביטולים והחזרים</h2>
+  <p>מדיניות זו כפופה לחוק הגנת הצרכן, התשמ"א-1981 ולתקנות שמכוחו, ובכל מקרה של סתירה הוראות החוק גוברות.</p>
+
+  <h3>אין רכישה בדף הזה</h3>
+  <p>בדף הזה לא מתבצעת מכירה ולא נגבה תשלום. הפנייה מהדף, בשיחת טלפון או בהודעת ווטסאפ, נועדה לתאר את התקלה ולתאם בדיקה, ואינה מחייבת אף אחד מהצדדים.</p>
+
+  <h3>הזמנת עבודה</h3>
+  <p>הזמנת עבודה נעשית ישירות מול העסק, מחוץ לדף הזה. על ביטול הזמנה כזאת ועל החזר כספי בגינה יחולו הוראות חוק הגנת הצרכן, התשמ"א-1981, ככל שהן חלות.</p>
+
+  <h3>אחריות על העבודה</h3>
+  <p>יש אחריות על העבודה, שמשתנה בהתאם לסוג העבודה. היקף האחריות ומשכה נמסרים ללקוח לפני תחילת העבודה, בהתאם לעבודה שסוכמה.</p>
+
+  <!-- ===== 3. מדיניות פרטיות. צדדי ג' לפי סריקת הקוד בלבד: קישור ווטסאפ (הגופנים מאוחסנים עם הדף). אין כלי מדידה, אין פיקסל, אין טופס ===== -->
+  <h2 id="privacy">מדיניות פרטיות</h2>
+  <p>אנחנו מכבדים את פרטיותך ואוספים אך ורק מידע הדרוש למענה לפנייה ולמתן השירות. המדיניות חלה על כל עמודי האתר: העמוד הראשי, העמוד הזה ועמוד השגיאה.</p>
+
+  <h3>איזה מידע נאסף</h3>
+  <ul>
+    <li><strong>מידע שנמסר מרצון:</strong> בדף אין טופס, והוא עצמו אינו אוסף פרטים. מידע נמסר רק כשאתה פונה ביוזמתך, בטלפון, בווטסאפ או במייל: מספר הטלפון שלך וכל פרט שתבחר למסור, כמו שם, כתובת, תיאור התקלה ותמונות שלה.</li>
+    <li><strong>מידע טכני:</strong> סוג דפדפן, סוג מכשיר וכתובת IP, הנאספים אוטומטית על ידי שרת האחסון של הדף לצורכי אבטחה ותפעול.</li>
+  </ul>
+
+  <h3>למה משתמשים במידע</h3>
+  <ul>
+    <li>מענה לפנייה, תיאום הביקור ומתן השירות.</li>
+    <li>עמידה בדרישות הדין ושמירה על אבטחת המידע.</li>
+  </ul>
+
+  <h3>שירותי צד שלישי המוטמעים בדף</h3>
+  <p>להפעלת הדף והשירות אנחנו נעזרים בספקים הבאים, שלכל אחד מהם מדיניות פרטיות משלו והמידע הנאסף על ידו כפוף לה:</p>
+  <ul>
+    <li><strong>WhatsApp (Meta):</strong> לחיצה על כפתור הווטסאפ שבדף פותחת שיחת ווטסאפ עם העסק, ותוכן השיחה כפוף למדיניות הפרטיות של WhatsApp.</li>
+    <li><strong>Google Tag Manager, Google Analytics ו-Google Ads (Google):</strong> כלים למדידת הביקורים בדף ולמדידת הפניות שמגיעות מהפרסום. הכלים אוספים מידע טכני כמו סוג מכשיר ודפדפן, כתובת IP, העמוד שממנו הגעת והלחיצות על כפתורי החיוג והווטסאפ, ושומרים עוגיות בדפדפן. המידע משמש לניתוח ולשיפור הדף והפרסום, ומעובד בהתאם למדיניות הפרטיות של Google.</li>
+  </ul>
+  <p>הגופנים שבהם הדף מוצג נשמרים יחד עם הדף ונטענים מאותו שרת, ולא משרת של צד שלישי.</p>
+
+  <h3>העברת מידע לחו"ל</h3>
+  <p>חלק מהספקים שלעיל שומרים מידע על שרתים מחוץ לישראל. השימוש בדף מהווה הסכמה להעברת המידע ולשמירתו אצלם, בהתאם למדיניות הפרטיות שלהם.</p>
+
+  <h3>עוגיות ואחסון מקומי בדפדפן</h3>
+  <p>הדף משתמש בעוגיות של Google (Analytics ו-Google Ads), שנטענות דרך Google Tag Manager, כדי למדוד כמה אנשים מבקרים בדף, מאיפה הגיעו והאם פנו אלינו. העוגיות האלה אינן מזהות אותך בשמך. בנוסף, הדף שומר במכשיר שלך, באחסון המקומי של הדפדפן (localStorage), את ההגדרות שבחרת בתפריט הנגישות ואת העובדה שראית את ההודעה בתחתית הדף. שני הפרטים האלה נשארים במכשיר שלך ואינם נשלחים לאף אחד. אפשר לחסום או למחוק עוגיות ואחסון מקומי דרך הגדרות הדפדפן, וכן להגביל התאמה אישית של מודעות בהגדרות המודעות של Google.</p>
+
+  <h3>אבטחה ושמירת מידע</h3>
+  <p>פרטים שתמסור בפנייה נשמרים אצלנו כל עוד הם נדרשים למתן השירות או על פי דין, <strong>ואינם נמכרים לצדדים שלישיים</strong>. אנו נוקטים באמצעים סבירים לאבטחתם, אך לא ניתן להבטיח הגנה מוחלטת.</p>
+
+  <h3>הזכויות שלך</h3>
+  <p>בהתאם לחוק הגנת הפרטיות, התשמ"א-1981, יש לך זכות לעיין במידע שנאסף עליך ולבקש את תיקונו או את מחיקתו. לפנייה: <a href="mailto:yoavhileli@gmail.com" dir="ltr">yoavhileli@gmail.com</a> או בטלפון <a href="tel:0526555942" dir="ltr">052-6555942</a>. נשיב בתוך זמן סביר.</p>
+
+  <h3>פרטיות של קטינים</h3>
+  <p>אנו לא אוספים במכוון מידע על מי שטרם מלאו לו 18. אם נודע לך שקטין מסר לנו מידע, אנא פנה אלינו ונמחק אותו.</p>
+
+  <h3>שינויים במדיניות</h3>
+  <p>המדיניות עשויה להתעדכן. הנוסח המחייב הוא זה שמופיע בעמוד זה, ותאריך העדכון האחרון בראשו.</p>
+
+  <!-- ===== 4. הצהרת נגישות. ברשימה רק מה שנבדק בפועל ב-1 בדצמבר 2026: בקוד, ובדפדפן Chrome מול שרת התצוגה המקומי, ברוחבי מסך 320 עד 1280. מה שנמצא ולא תוקן נמצא בפערים הידועים. כל שינוי בדף מחייב מדידה חוזרת לפני שמשאירים שורה ברשימה ===== -->
+  <h2 id="accessibility">הצהרת נגישות</h2>
+  <p>אנחנו רואים חשיבות בכך שהדף יהיה נגיש וזמין לכל אדם, לרבות אנשים עם מוגבלות. הדף נבנה בשאיפה לעמידה בהנחיות <strong>WCAG 2.0 ברמה AA</strong> ובתקנות שוויון זכויות לאנשים עם מוגבלות (התאמות נגישות לשירות), התשע"ג-2013, ככל שהן חלות.</p>
+
+  <h3>מה נעשה בפועל</h3>
+  <p>הרשימה כוללת רק מה שנבדק בפועל, בקוד ובדפדפן Chrome, בשלושת עמודי האתר: העמוד הראשי, העמוד הזה ועמוד השגיאה.</p>
+  <ul>
+    <li>מבנה כותרות היררכי וסמנטי המאפשר ניווט בקורא מסך.</li>
+    <li>טקסט חלופי (alt) לכל תמונה נושאת תוכן.</li>
+    <li>לכל קישור וכפתור יש כיתוב, ולכפתורים שמוצגים כסמל בלבד יש תווית לקוראי מסך. האייקונים הדקורטיביים מוסתרים מקוראי מסך.</li>
+    <li>ניגודיות צבעים של 4.5 לפחות לטקסט גוף, שנמדדה ולא שוערכה.</li>
+    <li>גודל טקסט של 14 פיקסלים לפחות, וכפתורים בגובה 44 פיקסלים לפחות.</li>
+    <li>ניווט מלא באמצעות מקלדת, עם סימון ברור של האלמנט שבפוקוס.</li>
+    <li>קישור "דלג לתוכן הראשי" למשתמשי מקלדת, בכל עמודי האתר.</li>
+    <li>כיבוד העדפת המערכת להפחתת תנועה (prefers-reduced-motion).</li>
+    <li>שפת העמוד (עברית) וכיווניות מימין לשמאל (RTL) מוגדרות בקוד בכל העמודים.</li>
+    <li>הדף מותאם לגלישה במחשב, בטאבלט ובמובייל: נבדק ברוחבי מסך של 320 עד 1280 פיקסלים, בלי גלילה אופקית ובלי תוכן חתוך.</li>
+    <li><strong>תפריט נגישות</strong> בצד המסך: הגדלה והקטנה של הטקסט, ניגודיות גבוהה, שחור לבן, היפוך צבעים, הדגשת קישורים וכותרות, גופן קריא, עצירת אנימציות, סמן גדול וריווח שורות. התפריט קיים <strong>בכל עמודי האתר</strong>, לרבות העמוד הזה ועמוד השגיאה, וההגדרות נשמרות בדפדפן ונשארות כשעוברים בין העמודים. הן חלות על כל תוכן העמוד, לרבות פס החיוג הקבוע שבתחתית המסך במובייל וההודעה שבתחתית הדף.</li>
+  </ul>
+
+  <h3>פערים ידועים</h3>
+  <p>אנחנו ממשיכים לבדוק ולשפר, וכרגע ידועים לנו הפערים הבאים:</p>
+  <ul>
+    <li>אחת מדרכי הפנייה מהדף היא WhatsApp, שרמת הנגישות שלו אינה בשליטתנו. ניתן לפנות אלינו גם בטלפון או במייל.</li>
+    <li>הבדיקות נעשו בדפדפן Chrome בלבד, והדף עדיין לא נבדק עם קורא מסך.</li>
+  </ul>
+
+  <h3>רכז הנגישות ופניות בנושא נגישות</h3>
+  <p>נתקלת בקושי בגלישה בדף? נשמח לשמוע ונפעל לתקן. רכז הנגישות: יואב הללי, מייל <a href="mailto:yoavhileli@gmail.com">yoavhileli@gmail.com</a>, טלפון <a href="tel:0526555942">052-6555942</a>. נשיב בתוך זמן סביר.</p>
+  <p class="updated">תאריך עדכון ההצהרה: 1 בדצמבר 2026.</p>
+
+  <a class="back" href="./">חזרה לעמוד הראשי</a>
+</main>
+
+<footer>
+  <span class="brand">יואב הללי אינסטלציה ושיפוצים</span>
+  <!-- הטלפון והמייל נלקחו מהאתר הקודם וממתינים לאישור של יואב לפרסום. -->
+  <p><span class="nw">טלפון: <a href="tel:0526555942" dir="ltr">052-6555942</a></span> · <span class="nw">ווטסאפ: <a href="https://wa.me/972526555942" target="_blank" rel="noopener" dir="ltr">052-6555942</a></span> · <span class="nw">מייל: <a href="mailto:yoavhileli@gmail.com" dir="ltr">yoavhileli@gmail.com</a></span></p>
+  <p>יואב הללי, ע.מ. 300588837</p>
+  <p>© 2026 יואב הללי אינסטלציה ושיפוצים. כל הזכויות שמורות.</p>
+  <nav aria-label="מידע משפטי">
+    <a href="#terms">תנאי שימוש</a> · <a href="#refunds">מדיניות ביטולים</a> · <a href="#privacy">מדיניות פרטיות</a> · <a href="#accessibility">הצהרת נגישות</a>
+  </nav>
+</footer>
+
+<button type="button" class="a11y-btn" id="a11yBtn" aria-label="פתיחת תפריט נגישות" aria-expanded="false" aria-controls="a11yPanel">
+  <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"/><path d="M10 16.5l2 -3l2 3m-2 -3v-2l3 -1m-6 0l3 1"/><path d="M11.5 7.5a.5 .5 0 1 0 1 0a.5 .5 0 1 0 -1 0" fill="currentColor"/></svg>
+</button>
+<div class="a11y-panel" id="a11yPanel" role="dialog" aria-modal="false" aria-label="תפריט נגישות" hidden>
+  <div class="a11y-head"><b>תפריט נגישות</b><button type="button" class="a11y-close" id="a11yClose" aria-label="סגירת תפריט הנגישות"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6l-12 12"/><path d="M6 6l12 12"/></svg></button></div>
+  <div class="a11y-grid">
+    <button type="button" data-a11y="font+">הגדלת טקסט</button>
+    <button type="button" data-a11y="font-">הקטנת טקסט</button>
+    <button type="button" data-a11y="contrast" aria-pressed="false">ניגודיות גבוהה</button>
+    <button type="button" data-a11y="gray" aria-pressed="false">שחור לבן</button>
+    <button type="button" data-a11y="invert" aria-pressed="false">היפוך צבעים</button>
+    <button type="button" data-a11y="links" aria-pressed="false">הדגשת קישורים</button>
+    <button type="button" data-a11y="readable" aria-pressed="false">גופן קריא</button>
+    <button type="button" data-a11y="motion" aria-pressed="false">עצירת אנימציות</button>
+    <button type="button" data-a11y="cursor" aria-pressed="false">סמן גדול</button>
+    <button type="button" data-a11y="lines" aria-pressed="false">ריווח שורות</button>
+    <button type="button" data-a11y="heads" aria-pressed="false">הדגשת כותרות</button>
+  </div>
+  <button type="button" class="a11y-reset" data-a11y="reset">איפוס כל ההגדרות</button>
+  <p class="a11y-foot"><a href="#accessibility">להצהרת הנגישות המלאה</a></p>
+</div>
+
+<script>
+/* תפריט הנגישות: 11 מצבים, כל אחד מחלקה על html, נשמר ב-localStorage */
+(function(){
+  var root = document.documentElement, btn = document.getElementById('a11yBtn'), panel = document.getElementById('a11yPanel');
+  if (!btn || !panel) return;
+  var toggles = ['contrast','gray','invert','links','readable','motion','cursor','lines','heads'];
+  var state = {font:0};
+  try { state = Object.assign(state, JSON.parse(localStorage.getItem('lp_a11y') || '{}')); } catch(err){}
+  function apply(){
+    root.classList.remove('a11y-font-1','a11y-font-2','a11y-font-3');
+    if (state.font > 0) root.classList.add('a11y-font-' + state.font);
+    toggles.forEach(function(k){
+      root.classList.toggle('a11y-' + k, !!state[k]);
+      var b = panel.querySelector('[data-a11y="' + k + '"]'); if (b) b.setAttribute('aria-pressed', state[k] ? 'true' : 'false');
+    });
+    try { localStorage.setItem('lp_a11y', JSON.stringify(state)); } catch(err){}
+  }
+  function open(){ panel.hidden = false; btn.setAttribute('aria-expanded','true'); var f = panel.querySelector('button'); if (f) f.focus(); }
+  function close(){ panel.hidden = true; btn.setAttribute('aria-expanded','false'); btn.focus(); }
+  btn.addEventListener('click', function(){ panel.hidden ? open() : close(); });
+  document.getElementById('a11yClose').addEventListener('click', close);
+  document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !panel.hidden) close(); });
+  document.addEventListener('click', function(e){ if (!panel.hidden && !panel.contains(e.target) && e.target !== btn && !btn.contains(e.target)) close(); });
+  panel.addEventListener('click', function(e){
+    var b = e.target.closest('[data-a11y]'); if (!b) return;
+    var k = b.getAttribute('data-a11y');
+    if (k === 'font+') state.font = Math.min(3, (state.font||0) + 1);
+    else if (k === 'font-') state.font = Math.max(0, (state.font||0) - 1);
+    else if (k === 'reset') state = {font:0};
+    else state[k] = !state[k];
+    apply();
+  });
+  apply();
+})();
+</script>
+</body>
+</html>
