@@ -413,6 +413,8 @@ html.a11y-heads h1,html.a11y-heads h2,html.a11y-heads h3{outline:3px solid var(-
 /* ===== מדיה ===== */
 @media (max-width:720px){
   .sticky{display:block;padding-left:56px}
+  /* התג של Netlify (תוכנית חינמית) עולה מעל פס החיוג כשהפס מוצג, כדי לא לכסות את הכפתורים. לא מסתירים אותו */
+  html:has(#sticky.show) #nl-badge-frame{bottom:var(--dock)!important}
   .a11y-panel{top:auto;bottom:0;transform:none;width:100vw;border-radius:16px 16px 0 0;max-height:80vh;padding-bottom:calc(18px + env(safe-area-inset-bottom))}
   /* קו הקיפול: כפתור החיוג הראשון בתוך 640 הפיקסלים הראשונים. הכותרת זורמת כגוש אחד, התמונה נחתכת לרצועה, והריווח מצומצם */
   h1 .lg{display:inline}
